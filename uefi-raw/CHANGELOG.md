@@ -107,6 +107,7 @@
 - `NvmExpressFusedOperation`.
 - `EraseBlockProtocol`.
 - `BlockIoCryptoProtocol`.
+- `TapeIoProtocol` and `TapeHeader`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
