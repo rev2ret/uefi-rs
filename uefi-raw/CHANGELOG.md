@@ -105,6 +105,7 @@
 - `SimpleFileSystemProtocol::REVISION`.
 - `ScsiIoTargetStatus::ACA_ACTIVE` and `ScsiIoTargetStatus::TASK_ABORTED`.
 - `NvmExpressFusedOperation`.
+- `EraseBlockProtocol`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
