@@ -78,6 +78,7 @@
 - `BootManagerPolicyProtocol`.
 - `ScanCode`.
 - `SimpleTextOutputForegroundColor` and `SimpleTextOutputBackgroundColor`.
+- `SimpleTextOutputDrawingChar`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
