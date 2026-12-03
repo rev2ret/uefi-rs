@@ -81,6 +81,7 @@
 - `SimpleTextOutputDrawingChar`.
 - `AbsolutePointerStateActiveButtons`.
 - `SerialIoProtocol_1_1::TERMINAL_DEVICE_TYPE_GUID`.
+- `HiiPackageType`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
