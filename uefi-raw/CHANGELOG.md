@@ -115,6 +115,8 @@
 - BTT layout types `BttInfoBlock`, `BttMapEntry`, and `BttFlog`.
 - `GptHeader`.
 - `MasterBootRecord`.
+- `SimpleNetworkProtocol::REVISION`, `NetworkMode::MAX_MCAST_FILTER_COUNT`, and
+  `Ip4Config2InterfaceInfo::NAME_SIZE`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
