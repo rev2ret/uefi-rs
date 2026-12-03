@@ -35,6 +35,8 @@
   attributes can make memory of the running image inaccessible, read-only, or
   non-executable, and clearing them removes protection that other code may rely
   on.
+- `proto::console::text::ScanCode` is a re-export of
+  `uefi_raw::protocol::console::ScanCode`, so both crates share one type.
 
 ## Fixed
 
