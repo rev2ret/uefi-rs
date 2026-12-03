@@ -20,6 +20,7 @@
 - `LocateSearchType`.
 - `OpenProtocolAttributes`.
 - `RuntimeServices::OPTIONAL_PTR`.
+- `VariableVendor::HARDWARE_ERROR_VARIABLE`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
