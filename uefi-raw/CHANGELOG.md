@@ -15,6 +15,7 @@
   `device_path::messaging::Vendor`.
 - `Clone`, `Copy`, `Default`, `PartialEq`, `Eq`, and `Hash` derives for
   `Ip4ConfigData` and `Ip4IcmpType`.
+- `Revision::EFI_2_110`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
