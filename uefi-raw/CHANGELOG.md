@@ -33,6 +33,7 @@
 - `MemoryAttributesTable` and `MemoryAttributesFlags`.
 - `ConformanceProfilesTable` and
   `ConfigurationTable::CONFORMANCE_PROFILES_GUID`.
+- Debug support table types in `table::debug_image_info`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
