@@ -66,6 +66,7 @@
 - `DriverSupportedEfiVersionProtocol`.
 - `DriverFamilyOverrideProtocol`.
 - `DriverHealthProtocol`.
+- `AdapterInformationProtocol`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
