@@ -67,6 +67,10 @@
 - `DriverFamilyOverrideProtocol`.
 - `DriverHealthProtocol`.
 - `AdapterInformationProtocol`.
+- `AdapterInformationProtocol` information blocks: `AdapterInfoMediaState`,
+  `AdapterInfoNetworkBoot`, `AdapterInfoSanMacAddress`,
+  `AdapterInfoUndiIpv6Support`, `AdapterInfoMediaType`, and
+  `AdapterInfoCdatType`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
