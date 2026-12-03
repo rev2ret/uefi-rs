@@ -25,6 +25,7 @@
 - `boot_manager` module with `LoadOption`, `LoadOptionAttributes`, and
   `BootOptionSupport`.
 - `boot_manager::{KeyOption, BootKeyData}`.
+- `ImageEntryPointFn`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
