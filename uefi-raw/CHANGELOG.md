@@ -119,6 +119,7 @@
   `Ip4Config2InterfaceInfo::NAME_SIZE`.
 - `ManagedNetworkProtocol`.
 - `Ip4Protocol`.
+- `Ip6Protocol`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
