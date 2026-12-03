@@ -76,6 +76,7 @@
 - `DecompressProtocol`.
 - `RegularExpressionProtocol`.
 - `BootManagerPolicyProtocol`.
+- `ScanCode`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
