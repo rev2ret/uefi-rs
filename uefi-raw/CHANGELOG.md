@@ -60,6 +60,7 @@
 - `LoadedImageProtocol::{REVISION, DEVICE_PATH_GUID}`.
 - `DeferredImageLoadProtocol`.
 - `PlatformDriverOverrideProtocol`.
+- `BusSpecificDriverOverrideProtocol`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
