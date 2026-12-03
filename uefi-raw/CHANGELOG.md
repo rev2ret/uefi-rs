@@ -111,6 +111,7 @@
 - `SdMmcPassThruProtocol`.
 - `RamDiskProtocol`.
 - `UfsDeviceConfigProtocol`.
+- `NvdimmLabelProtocol` and the Label Storage Area types.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
