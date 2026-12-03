@@ -16,6 +16,7 @@
 - `Clone`, `Copy`, `Default`, `PartialEq`, `Eq`, and `Hash` derives for
   `Ip4ConfigData` and `Ip4IcmpType`.
 - `Revision::EFI_2_110`.
+- `BootServices::SIGNATURE` and `RuntimeServices::SIGNATURE`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
