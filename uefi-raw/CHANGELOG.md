@@ -95,6 +95,8 @@
 - `HiiImageDecoderProtocol`.
 - `HiiFontGlyphGeneratorProtocol`.
 - `ConfigKeywordHandlerError`.
+- HII formset class GUIDs on `FormBrowser2Protocol` and
+  `IfrFormMapMethod::STANDARD_FORM_GUID`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
