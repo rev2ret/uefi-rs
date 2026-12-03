@@ -19,6 +19,7 @@
 - `BootServices::SIGNATURE` and `RuntimeServices::SIGNATURE`.
 - `LocateSearchType`.
 - `OpenProtocolAttributes`.
+- `RuntimeServices::OPTIONAL_PTR`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
