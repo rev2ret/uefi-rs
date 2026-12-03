@@ -72,6 +72,7 @@
   `AdapterInfoUndiIpv6Support`, `AdapterInfoMediaType`, and
   `AdapterInfoCdatType`.
 - `DebugSupportProtocol`.
+- `DebugPortProtocol`.
 
 ## Changed
 - **Breaking**: MSRV increased to 1.95.
